@@ -1,0 +1,6 @@
+print("hello world")
+print("my favourite song 'khai'")
+print(2*2)
+print("**********")
+print("*" *100)
+print("hello" *100)
